@@ -1,5 +1,5 @@
 /* Keeps the app itself on the device, so it opens without internet. Entries are not handled here. */
-const V='journal-8b64aaa4b1',FILES=['./','app.js','store.js','sync.js','inter.woff2','newsreader.woff2','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
+const V='journal-24f80708ff',FILES=['./','app.js','store.js','sync.js','inter.woff2','newsreader.woff2','manifest.webmanifest','icon-180.png','icon-192.png','icon-512.png'];
 addEventListener('install',e=>e.waitUntil(caches.open(V).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'}))))));
 addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x!=V&&x.startsWith('journal-')).map(x=>caches.delete(x)))).then(()=>clients.claim())));
 addEventListener('message',e=>{if(e.data=='go')skipWaiting()});
