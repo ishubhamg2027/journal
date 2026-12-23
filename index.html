@@ -190,6 +190,24 @@ main{padding:44px 40px 60px;width:100%}.two{display:grid;grid-template-columns:m
 .opn{min-height:60vh;display:grid;place-content:center;justify-items:center;text-align:center;gap:14px;max-width:420px;margin:auto}.opn svg{width:56px;height:56px}.opn .sg{animation:tw 1.5s ease-in-out infinite;animation-delay:calc(var(--n)*.15s)}@keyframes tw{50%{opacity:.25}}
 .late{background:#fdf7ec;border-radius:16px;padding:14px 16px;margin-bottom:18px}.late .lr{display:flex;align-items:center;gap:6px 10px;flex-wrap:wrap;padding:8px 0;border-top:1px solid #f1e6cf}.late .lr>span{flex:1 1 100%}.blm .mr.nil{fill:none;stroke:#e2e0da}
 .icp{display:flex;gap:6px;flex-wrap:wrap}.icp button{width:44px;border-radius:12px;display:grid;place-items:center;color:var(--soft);background:#f7f6f4}.icp [aria-pressed=true]{background:var(--p);color:var(--d);box-shadow:0 0 0 2px var(--m)}.icp .dot{width:20px;height:20px}
+/* phone: tighter type and controls. Boxes you type in stay at 16px, because the iPhone zooms the page for anything smaller. */
+@media(max-width:600px){:root{--h:50px}html{-webkit-text-size-adjust:100%}body{font-size:15px}input:not([type=range]),textarea,select{font-size:16px}.it textarea,.sp input,.mini,.field{font-size:16px}
+main{padding:18px 18px 100px}h1{font-size:25px}h2{font-size:16px}h3{font-size:15px}.s,.ring,.hb .top span,.tl .s{font-size:12.5px}.sch h1{font-size:20px}
+.head{margin-bottom:16px;gap:8px;align-items:center}.sec{margin-bottom:28px}.sh{margin-bottom:8px}.only{margin-bottom:14px}
+.seg button,.sch .seg button{font-size:13px;min-height:34px;padding:0 11px}.chip,.pop2 .chip,.gp .cat .chip,.pop2 .gp .chip{font-size:13px;min-height:34px;padding:0 9px;gap:5px}.chip svg.i{width:16px;height:16px}.chip .dot{width:7px;height:7px}
+.chips{gap:5px}.chips:has(>.star),.pop2 .chips:not(.sug),.lr .chips{gap:3px}
+.chips:has(>[data-a=cat]){flex-wrap:nowrap;gap:0;justify-content:space-between;overflow-x:auto;scrollbar-width:none}.chips:has(>[data-a=cat]) .chip{flex:none;padding:0 6.5px;gap:2px}.chips:has(>[data-a=cat]) .im{width:14px!important;margin:0}
+.pop2 .chips:has(>[data-a=ak]){flex-wrap:nowrap;justify-content:space-between;gap:0}.pop2 .chips:has(>[data-a=ak]) .chip{padding:0 6px;gap:4px}
+.btn{font-size:15px;padding:0 15px;min-height:42px}.tag{font-size:11.5px;padding:1px 7px}.hol{font-size:12px;padding:2px 8px}
+.tt{font-size:15px;padding:7px 0}.tr{min-height:50px;grid-template-columns:40px 1fr auto}.ck i{width:20px;height:20px}.disc{font-size:14px;min-height:40px;margin-top:2px}
+.hb{padding:10px 12px;margin-bottom:8px;border-radius:14px}.days i{width:31px;height:31px}.days .y.j::before{top:13px}.days button,.days div{font-size:12px}
+.moods button{font-size:12.5px;padding:8px 0}.moods svg{width:34px;height:34px}.ev{font-size:13px}.hr span{font-size:12px}
+.ins{font-size:15px;padding:14px;border-radius:14px}.ins p+p{font-size:13px}.wn{gap:8px;margin-bottom:12px}.wn div{padding:11px 10px;font-size:12.5px}.wn b{font-size:22px}
+.rf{padding:16px}.rf h2{font-size:18px;line-height:1.35}.dd,.dp{padding:14px}.la{font-size:14px;min-height:36px}.wk7 button{font-size:12.5px;padding:8px 0}.wk7 svg{width:30px;height:30px}.wk7 u{width:26px;height:26px}
+.ar{min-height:46px}.ar .go{font-size:15px}.dy7 h2{font-size:15px}.ws b{width:32px;height:32px;font-size:15px}.ws button,.mgr small{font-size:12px}.cl{min-height:56px}.cl .no{font-size:14px;width:26px;height:26px}
+.pop2 .chips:has(>.star){flex-wrap:nowrap;gap:4px}.pop2 .chips:has(>.star) .chip{flex:1 0 auto;justify-content:center;padding:0 5px;gap:3px;font-size:12.5px;white-space:nowrap}.pop2 .chips:has(>.star) svg{width:14px!important;height:14px!important;margin:0}.dy7 h2{flex-wrap:nowrap;white-space:nowrap}.dy7 h2 .hol{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.dy7 h2 .add{flex:none}
+.gb h2{font-size:17px}.cv strong{font-size:14px}.pt .u{font-size:12px}.md i,.md small{font-size:12px}
+nav button{font-size:11px;gap:2px;padding:7px 0}nav svg.i{width:21px;height:21px}#fab{width:50px;height:50px}.ftr{font-size:12.5px}#toast{font-size:14px}}
 </style></head><body>
 <div id="app"><nav id="nav" aria-label="Pages"></nav><main id="main"></main></div>
 <button id="fab" data-a="add" aria-label="Add something" title="Add (N)"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
